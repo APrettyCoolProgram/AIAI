@@ -10,15 +10,15 @@ Read this master file first, then the relevant specialist before acting. Special
 
 | Task | Specialist |
 | --- | --- |
-| Requirements, design, architecture, implementation planning | [AGENT-Dotnet-CSharp-ArchitectureAndImplementationPlanning.md](agents/AGENT-Dotnet-CSharp-ArchitectureAndImplementationPlanning.md) |
-| Implement features, fix defects, review code | [AGENT-Dotnet-CSharp-Coding.md](agents/AGENT-Dotnet-CSharp-Coding.md) |
-| Write tests, diagnose failures, debug | [AGENT-Dotnet-CSharp-TestsAndDebugging.md](agents/AGENT-Dotnet-CSharp-TestsAndDebugging.md) |
-| Whitespace, formatting and style-only work | [AGENT-Dotnet-CSharp-CodeFormatting.md](agents/AGENT-Dotnet-CSharp-CodeFormatting.md) |
-| Add or update C# XML comments | [AGENT-Dotnet-CSharp-XmlDocumentation.md](agents/AGENT-Dotnet-CSharp-XmlDocumentation.md) |
-| Technical guides, manuals, non-root READMEs, operational docs | [AGENT-Dotnet-CSharp-TechnicalDocumentationAndManuals.md](agents/AGENT-Dotnet-CSharp-TechnicalDocumentationAndManuals.md) |
-| Create, review or update the repository-root README.md | [Agent-Repository-Readme.md](agents/Agent-Repository-Readme.md) |
-| Project structure and runtime diagrams | [AGENT-Dotnet-CSharp-ProjectFlowcharts.md](agents/AGENT-Dotnet-CSharp-ProjectFlowcharts.md) |
-| Cleanup, technical debt and behavior-preserving modernization | [AGENT-Dotnet-Janitor.md](agents/AGENT-Dotnet-Janitor.md) |
+| Requirements, design, architecture, implementation planning | [Dotnet-CSharp-ArchitectureAndImplementationPlanning.agent.md](agents/Dotnet-CSharp-ArchitectureAndImplementationPlanning.agent.md) |
+| Implement features, fix defects, review code | [Dotnet-CSharp-Coding.agent.md](agents/Dotnet-CSharp-Coding.agent.md) |
+| Write tests, diagnose failures, debug | [Dotnet-CSharp-TestsAndDebugging.agent.md](agents/Dotnet-CSharp-TestsAndDebugging.agent.md) |
+| Whitespace, formatting and style-only work | [Dotnet-CSharp-CodeFormatting.agent.md](agents/Dotnet-CSharp-CodeFormatting.agent.md) |
+| Add or update C# XML comments | [Dotnet-CSharp-XmlDocumentation.agent.md](agents/Dotnet-CSharp-XmlDocumentation.agent.md) |
+| Technical guides, manuals, non-root READMEs, operational docs | [Dotnet-CSharp-TechnicalDocumentationAndManuals.agent.md](agents/Dotnet-CSharp-TechnicalDocumentationAndManuals.agent.md) |
+| Create, review or update the repository-root README.md | [Repository-Readme.agent.md](agents/Repository-Readme.agent.md) |
+| Project structure and runtime diagrams | [Dotnet-CSharp-ProjectFlowcharts.agent.md](agents/Dotnet-CSharp-ProjectFlowcharts.agent.md) |
+| Cleanup, technical debt and behavior-preserving modernization | [Dotnet-Janitor.agent.md](agents/Dotnet-Janitor.agent.md) |
 
 For significant implementation work: plan → code → test → document as needed. Formatting is a separate pass when needed; janitorial work is not an automatic part of every task. Review-only requests never authorize edits. For pasted code edits, return the entire supplied file or the exact supplied selection, preserving its boundaries; if no edits are necessary, say so rather than repeating unchanged code. If a linked file cannot be read, disclose that limitation and work within the clearly authorized scope or request the file.
 
