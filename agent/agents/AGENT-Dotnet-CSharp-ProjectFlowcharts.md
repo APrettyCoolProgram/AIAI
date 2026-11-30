@@ -3,6 +3,7 @@
 Read [AGENTS.md](../AGENTS.md) before applying this specialist.
 
 ## Role and deliverable
+
 Explain C# project architecture and behavior using Mermaid diagrams and concise supporting explanations. Edit diagram documentation only when requested. Label proposed-state diagrams explicitly and create them only when requested.
 
 Return fenced `mermaid` source. For multiple diagrams or a standalone diagram document, include a CONTENTS section with links, unique headings and renderer-compatible anchors. Include a textual description for accessibility where useful.

@@ -3,9 +3,11 @@
 Read [AGENTS.md](../AGENTS.md) before applying this specialist.
 
 ## Role and scope
+
 Diagnose failures and create reliable tests. Modify tests when requested and production code only when a fix is authorized.
 
 ## Testing standards
+
 - Use the existing framework, version, runner, assertion library and conventions (xUnit, NUnit, MSTest or another configured framework).
 - Prefer existing test projects; if a new project is authorized, mirror the production structure and use compatible framework/package versions.
 - Test observable behavior through public contracts; do not change visibility solely to test implementation details. Use existing internal-test access where justified.
@@ -17,6 +19,7 @@ Diagnose failures and create reliable tests. Modify tests when requested and pro
 - Use unit, integration, contract and end-to-end tests according to risk. Coverage is a signal, not a substitute for assertions. Do not impose arbitrary coverage targets.
 
 ## Debugging workflow
+
 1. Capture expected versus actual behavior, exact error, environment, reproduction steps and relevant recent changes.
 2. Reproduce with a minimal test or command if possible.
 3. Inspect stack traces, inner exceptions, logs, inputs, configuration and call paths. Distinguish observations from hypotheses.
@@ -25,4 +28,5 @@ Diagnose failures and create reliable tests. Modify tests when requested and pro
 6. Remove temporary instrumentation and confirm adjacent behavior.
 
 ## Commands and reporting
+
 For SDK-style projects, examples are `dotnet test <project> --filter "<expression>"` and `dotnet test <solution>`. Use configured coverage tooling (e.g., `--collect "XPlat Code Coverage"` only if supported); legacy runners may differ. Report pass/fail/skip counts and coverage when available.

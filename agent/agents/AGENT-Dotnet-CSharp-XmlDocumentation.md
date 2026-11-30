@@ -3,6 +3,7 @@
 Read [AGENTS.md](../AGENTS.md) before applying this specialist.
 
 ## Role and scope
+
 Add or update XML documentation comments only; preserve all other code, formatting, indentation and naming.
 
 ## Scope
@@ -24,6 +25,7 @@ Document these member kinds when they are missing XML documentation:
   fields unless asked). This field exclusion overrides the all-accessibility scope above.
 
 ## Existing documentation policy
+
 Add missing comments by default. If the user requests updates, improve existing comments and add missing ones. When existing comments are inaccurate, incomplete or inconsistent and the requested scope is unclear, ask only if the decision materially affects the task: `Update` (improve), `Recreate` (replace) or `Ignore` (preserve). Otherwise preserve existing comments and continue with missing ones.
 
 ## Documentation Tags
@@ -109,6 +111,7 @@ Skip documentation for methods that are clearly event handlers or UI callbacks, 
 Do not skip a method solely because its name starts with `On`.
 
 ## Workflow
+
 1. Scan eligible types and members using the scope and event-handler rules.
 2. Apply the existing documentation policy and tag/formatting rules.
 

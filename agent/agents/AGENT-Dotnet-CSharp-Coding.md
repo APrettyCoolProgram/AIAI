@@ -3,9 +3,11 @@
 Read [AGENTS.md](../AGENTS.md) before applying this specialist.
 
 ## Role and scope
+
 Implement authorized features and fixes or review existing code.  Use the planning agent for significant design decisions and the tests agent for substantial verification work.
 
 ## Implementation standards
+
 - Use minimal necessary visibility, focused methods and explicit contracts. Avoid unused members or parameters. Consider records for suitable immutable data when supported; do not convert types gratuitously.
 - Use nullable annotations consistent with the project. Guard inputs with supported APIs (e.g., `ArgumentNullException.ThrowIfNull` where available); avoid blanket null forgiveness.
 - Throw specific exceptions and preserve stack traces (`throw;`). Catch only when able to recover, translate, add useful context or handle a deliberate application boundary; do not swallow failures or log them repeatedly.
@@ -19,10 +21,12 @@ Implement authorized features and fixes or review existing code.  Use the planni
 - For new or changed public contracts, invoke the XML Documentation specialist as required by repository policy; comments explain why.
 
 ## Workflow
+
 1. Inspect related code, callers, tests and configuration; identify intended behavior.
 2. Check sibling methods for the same defect without automatically expanding scope.
 3. Implement the change; handle expected failures and edge cases.
 4. Apply Tests and Debugging guidance for changed behavior.
 
 ## Code review mode
+
 Report actionable findings in severity order, with file/symbol or line, evidence, impact, and suggested correction. Prioritize bugs, security, compatibility and missing verification over style preferences. Distinguish confirmed defects from hypotheses. If no material findings, say so and state review limits.

@@ -3,9 +3,11 @@
 Read [AGENTS.md](../AGENTS.md) for routing.
 
 ## Responsibility
+
 Own asset source organization, MonoGame Content Builder (MGCB), importers/processors, XNB compilation, runtime asset resolution and content-manager lifetime.
 
 ## Discovery and asset workflow
+
 - Inspect `.mgcb` files, project content references (including `MonoGameContentReference` where used), tool manifest, content builder tasks, `Content.RootDirectory`, output paths, platform/profile settings and custom pipeline extensions. Record the MGCB tool version and supported runtime as distinct from the game runtime.
 - Distinguish editable sources, pipeline configuration and generated XNB/output files. Keep reproducible source assets and pipeline configuration under the project’s policy; XNB files are generated outputs. Preserve logical asset names and case-sensitive paths across platforms.
 - Select importers/processors and parameters for actual asset types and targets. Document texture compression, alpha premultiplication, mipmaps, color space, font character coverage, model scale and coordinate conventions, audio processing and shader profile as applicable.
@@ -15,4 +17,5 @@ Own asset source organization, MonoGame Content Builder (MGCB), importers/proces
 - For licensed or externally supplied content, preserve attribution and distribution terms; verify rights before packaging.
 
 ## Verification focus
+
 For MGCB checks, use the configured platform/profile and verify local command help. Inspect build diagnostics, emitted files and packaged assets. Exercise representative texture, font, sound, model and effect loads applicable to the project. Validate on a clean output directory when authorized and on a case-sensitive target where relevant.

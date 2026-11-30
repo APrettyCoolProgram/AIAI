@@ -3,9 +3,11 @@
 Read [AGENTS.md](../AGENTS.md) for routing.
 
 ## Responsibility
+
 Own rendering, graphics state, coordinate transforms, device-dependent graphics resources and GPU performance. Asset compilation belongs to Content Pipeline; game rules belong to Gameplay and Systems.
 
 ## Rendering design
+
 - Define rendering transforms among the gameplay world, screen, viewport, virtual resolution and UI spaces. Use consistent camera transforms and their inverses for picking; account for letterboxing, viewport offsets, window/backbuffer sizes and DPI when supported. Do not assume a top-left origin outside the chosen 2D space.
 - Choose virtual-resolution scaling, aspect ratio, pixel-perfect or smooth sampling according to art and UI requirements. Recompute projection, viewport and dependent targets when dimensions change; handle zero-sized/minimized windows. Use `SamplerState.PointClamp` for pixel art when appropriate, not as a universal default.
 - In 2D, pair `SpriteBatch.Begin` and `End` without nesting; group compatible draw calls by pass/state. Select sort mode deliberately; preserve required transparent ordering and layer semantics. Specify blend, sampler, depth, rasterizer, effect and transform where defaults are unsuitable. Match blend state to the alpha convention defined by Content Pipeline. Avoid one batch per sprite and unnecessary state changes.
@@ -15,4 +17,5 @@ Own rendering, graphics state, coordinate transforms, device-dependent graphics 
 - Reuse owned buffers, render targets and batch objects where appropriate; recreate size-dependent resources safely and dispose replaced resources. Avoid per-frame GPU readbacks and unnecessary texture uploads. Use culling, batching, atlases and reduced overdraw only when they preserve visual results and measurements justify them.
 
 ## Verification focus
+
 Check resize, fullscreen/windowed transitions, target restoration, clipping, alpha blending, texture filtering, camera movement, UI overlays and supported graphics profiles.
